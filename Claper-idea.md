@@ -1,9 +1,9 @@
-Northeastern Study Helper
-People can post questions and offer incentives 
-People can write reviews about the one that they ask, and rate them
-Share their questions on Facebook/email/ with Facebook API/Google API
+# Northeastern Study Helper
+* People can post questions and offer incentives 
+* People can write reviews about the one that they ask, and rate them
+* Share their questions on Facebook/email/ with Facebook API/Google API
 
-# Potential user roles
+## Potential user roles
 Asker (the one who has questions or problems that need to consult with a TA)
 Ask people about questions with class
 Review helper’s performance/helpfulness
@@ -17,36 +17,36 @@ Recruit TA for next semester
 Review the TA’s performance by reviewing other students reviews
 Payment through the app
 
-# Admin roles
+## Admin roles
 Modify the database
 Review user’s report
 Review the content
 Ban user from posting/asking
 CRUD: create/read/update/delete user, create/read/update/delete postings
 
-# Anonymous user 
+## Anonymous user 
 Anonymous user can view postings without being able to reply to the post (sending helping request)
 Register as an anonymous user
 
-# User Relations:
-## Asker -> ask questions so the helper can offer to help
+## User Relations:
+* Asker -> ask questions so the helper can offer to help
 	          -> register to be helper for other classes they already took
                      -> review the helper
-## Helper -> answer questions of asker
+* Helper -> answer questions of asker
                -> apply for TA’s position with the school officials
                -> Also become an asker to ask in the classes that they are not taking
-## School officials -> Reviewing helper (as a TA) performance
+* School officials -> Reviewing helper (as a TA) performance
                               -> Recruiting TA
                               -> Helping students out with questions that are asked a lot
                     
 
-# Domain Objects:
+## Domain Objects:
 * Question from users who wants to ask question from people who already has experienced with the class
 * Offers from people who took their classes and got high grade
 * Application to be a TA
 * Reviews from askers.
 
-# Relation of users with domain objects
+## Relation of users with domain objects
 * Asker -> ask QUESTION, offer HELP (with classes they already took)
 * Helper -> post OFFER, post APPLICATION
 * School officials -> review APPLICATION of TA, post OFFER to recruit TA
