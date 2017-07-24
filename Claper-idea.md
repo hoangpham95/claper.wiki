@@ -4,18 +4,18 @@
 * Share their questions on Facebook/email/ with Facebook API/Google API
 
 ## Potential user roles
-Asker (the one who has questions or problems that need to consult with a TA)
-Ask people about questions with class
-Review helper’s performance/helpfulness
-Chat and coordinate with the one that will help them with homework and pay them
-Helper (the one that offers to help other people)
-Offer to help people in the class that they’re already took
-Receive money from help
-Apply as a TA for school’s recruitment
-School officials
-Recruit TA for next semester
-Review the TA’s performance by reviewing other students reviews
-Payment through the app
+### Asker (the one who has questions or problems that need to consult with a TA)
+* Ask people about questions with class
+* Review helper’s performance/helpfulness
+* Chat and coordinate with the one that will help them with homework and pay them
+### Helper (the one that offers to help other people)
+* Offer to help people in the class that they’re already took
+* Receive money from help
+* Apply as a TA for school’s recruitment
+### School officials
+* Recruit TA for next semester
+* Review the TA’s performance by reviewing other students reviews
+* Receive payment through the app
 
 ## Admin roles
 Modify the database
@@ -25,8 +25,8 @@ Ban user from posting/asking
 CRUD: create/read/update/delete user, create/read/update/delete postings
 
 ## Anonymous user 
-Anonymous user can view postings without being able to reply to the post (sending helping request)
-Register as an anonymous user
+* Anonymous user can view postings without being able to reply to the post (sending helping request)
+* Register as a user (asker/helper/school officials)
 
 ## User Relations:
 * Asker -> ask questions so the helper can offer to help
