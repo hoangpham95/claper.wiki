@@ -1,1 +1,1 @@
-![Design UML](http://imgur.com/a/fddvn)
+![Design UML](http://i.imgur.com/a3G9qSR.png)
