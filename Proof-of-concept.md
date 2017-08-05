@@ -1,0 +1,1 @@
+The initial api is to query the classes in Northeastern and the posts that are associated with each class.
