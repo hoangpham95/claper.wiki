@@ -1,4 +1,4 @@
-Now the project has user login, user register and user profile page, and a page to create a new post. All the domain objects (user, post) are linked with the database either using mongodb and mongoose. All the links to the webpages are declared in `config.js`:
+Now the project has user login, user register and user profile page, and a page to create a new post. All the domain objects (user, post) are linked with the database either using mongodb and mongoose. All the links to the user's webpages are declared in `config.js`:
 
 * `#/user/login` to login
 * `#/register` to register
