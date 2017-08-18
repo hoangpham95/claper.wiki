@@ -1,2 +1,2 @@
-# Use Case 1: Instructions to test user to user relation use case, e.g., user follows a user, user sends message to another user, user comments on the timeline of another user, etc. *
+# Use Case 1: Instructions to test user to user relation
 If alice post a question, anyone registered can send email to alice using the 'email author' button. He/she can also like that post and share that post on Facebook. 
