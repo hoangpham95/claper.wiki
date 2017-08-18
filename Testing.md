@@ -24,7 +24,12 @@ When you create a new post, you can type to the autocomplete bar, the places API
 ## Instructions to test detail view of a search result,
 On the main screen, you can select the class from the major and the app will fetch the lists of post about that class. Clicking on the post will direct you to the post's detail and the user can interact with the post.
 
-* 
+* Go to post list like previous instructions
+
+There is another way to search. If you see the detail of a post on a larger screen device (like laptop), there will be a side panel for the list of post, and you can type in to see post that included the keyword that you want to find. Clicking on it will reveal the details of a post.
 
 ## Instructions to test profile view providing access to user
-After logging in, you will be directed to your profile, which include all the post that you made and all the reviews you received.  
+After logging in, you will be directed to your profile, which include all the post that you made and all the reviews you received. 
+### If you are admin
+* Go to your profile, and you will see there's an admin page to see all existing user
+ 
