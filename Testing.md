@@ -1,12 +1,21 @@
 ## Instructions to test user to user relation
-If alice post a question, anyone registered can send email to alice using the 'email author' button. He/she can also like that post and share that post on Facebook. 
+If alice post a question, anyone registered can send email to alice using the 'email author' button. He/she can also review that author if the author posted a helper. The instruction:
+* Go to `/posts/all` to see all post, or search for a class on the main page
+* Click on a post that you like to see in the post list screen
+* If you're not the post's author, you can review the author and have a relation between two of them (if the author post is a offer to help, or an TA's recruitment post)
+* You can also send email to any post's author
 
 ## Instructions to test user to domain object use case
+User can like/dislike a post with the thumbnail on a post detail screen. User can also share the post on Facebook. Same instructions as in the previous section. This time you can dislike or like the post.
 
 ## Instructions to test domain object to domain object use case 
+When you are viewing a post, you will be able to favorite the post. There will be a star button that you can press on the post detail screen, so that you can add it to your favorite post.
 
 ## Instructions to test searching a third party API
+When you create a new post, you can type to the autocomplete bar, the places API will fetch all the close by places and you can select the place that you want.
 
 ## Instructions to test detail view of a search result,
+On the main screen, you can select the class from the major and the app will fetch the lists of post about that class. Clicking on the post will direct you to the post's detail and the user can interact with the post.
 
-## Instructions to test profile view providing access to user 
+## Instructions to test profile view providing access to user
+After logging in, you will be directed to your profile, which include all the post that you made and all the reviews you received.  
