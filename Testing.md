@@ -14,6 +14,7 @@ Step:
 * Either try to view all posts on the main screen (or search for a class) will direct you to the post list
 * Click on a post you like to see, and if you like/favorite it, you can choose to do so
 * You can see your favorite post when you click on your profile.
+* You can also delete that favorite post from your profile by clicking the icon on the right.
 
 ## Instructions to test searching a third party API
 When you create a new post, you can type to the autocomplete bar, the places API will fetch all the close by places and you can select the place that you want.
